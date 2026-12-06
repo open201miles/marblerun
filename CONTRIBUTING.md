@@ -24,7 +24,7 @@ Welcome! We welcome contributions to `MarbleRun` (`llmauto` - Local-first multi-
 ### 2. Local Development Workflow (Plan D)
 ```bash
 # Clone the repository
-git clone https://github.com/ellmos-ai/MarbleRun.git MarbleRun
+git clone https://github.com/open201miles/marblerun.git MarbleRun
 cd MarbleRun
 
 # Install package in editable mode with test dependencies
@@ -77,7 +77,7 @@ By contributing to `MarbleRun`, you agree that your contributions will be licens
 ### 2. Lokaler Entwicklungs-Workflow (Plan D)
 ```bash
 # Klonen des Repositories
-git clone https://github.com/ellmos-ai/MarbleRun.git MarbleRun
+git clone https://github.com/open201miles/marblerun.git MarbleRun
 cd MarbleRun
 
 # Paket im Entwicklungsmodus mit Testabhängigkeiten installieren

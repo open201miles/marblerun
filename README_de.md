@@ -11,11 +11,11 @@ Universelles Automatisierungstool für autonome LLM-Agenten-Ketten ("Marble Runs
 **Kanonischer Suchname:** `ellmos MarbleRun` oder `llmauto`.
 Dieses Repository ist nicht das Confidential-Computing-Projekt `edgelesssys/marblerun` und kein Kugelbahn-Spielbaukasten, sondern ein Python-/Claude-Code-Automatisierungsframework für autonome LLM-Agenten-Ketten.
 
-[![Version](https://img.shields.io/badge/Version-0.1.3-blue.svg)](https://github.com/ellmos-ai/MarbleRun)
-[![CI](https://github.com/ellmos-ai/MarbleRun/actions/workflows/tests.yml/badge.svg)](https://github.com/ellmos-ai/MarbleRun/actions/workflows/tests.yml)
+[![Version](https://img.shields.io/badge/Version-0.1.3-blue.svg)](https://github.com/open201miles/marblerun)
+[![CI](https://github.com/open201miles/marblerun/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/marblerun/actions/workflows/tests.yml)
 [![Pytest](https://img.shields.io/badge/Pytest-187%20bestanden%20%7C%20100%25%20gr%C3%BCn-brightgreen.svg)]()
 [![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://python.org)
-[![Plattform](https://img.shields.io/badge/Plattform-Linux%20%7C%20Windows%20%7C%20macOS-blue.svg)](https://github.com/ellmos-ai/MarbleRun)
+[![Plattform](https://img.shields.io/badge/Plattform-Linux%20%7C%20Windows%20%7C%20macOS-blue.svg)](https://github.com/open201miles/marblerun)
 [![Code Style: Ruff](https://img.shields.io/badge/Code%20Style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 [![Datenschutz](https://img.shields.io/badge/Datenschutz-Netzwerk%20anbieterabh%C3%A4ngig-success.svg)](SECURITY.md)
 [![Sicherheitsrichtlinie](https://img.shields.io/badge/Sicherheit-Local--First%20%7C%20Non--Elevation-blue.svg)](SECURITY.md)
@@ -406,7 +406,7 @@ Runner-Einstellungen lösen konsistent in dieser Reihenfolge auf: Link-Override,
 ## 8. Installation & Voraussetzungen
 
 ```bash
-git clone https://github.com/ellmos-ai/MarbleRun.git
+git clone https://github.com/open201miles/marblerun.git
 cd MarbleRun
 
 # Direkt ausführen (ohne Installation, reine Standardbibliothek)
@@ -543,15 +543,15 @@ MarbleRun ist Teil des modularen Ökosystems von `ellmos-ai`, `dev-bricks` und `
 
 | Werkzeug | Ökosystem | Wozu es hier nützt |
 |---|---|---|
-| [COMA](https://github.com/ellmos-ai/coma) | `ellmos-ai` | Lebenszyklus-Schicht für Agenten (Prozessstart, Dateiprotokoll, Statusabfrage) -- die optionale Provider-Bridge, die Codex und Agy als Chain-Backends ergänzt |
-| [swarm_ai](https://github.com/ellmos-ai/swarm_ai) | `ellmos-ai` | Parallele Agenten-Orchestrierung mit Konsensabstimmung und Boss-Worker-Mustern -- dasselbe Problem ohne sequentielle Ketten gelöst |
-| [clutch](https://github.com/ellmos-ai/clutch) | `ellmos-ai` | Anbieterneutraler LLM-Router; liefert die optionale Fähigkeit `routing.default`, die dieses Modul in `ellmos-module.v2.json` deklariert |
-| [task-master](https://github.com/ellmos-ai/task-master) | `ellmos-ai` | Deterministische Aufgabenauswahl -- entscheidet, was ein Worker-Link als Nächstes anfasst, statt es dem Modell zu überlassen |
-| [lock-master](https://github.com/ellmos-ai/lock-master) | `ellmos-ai` | Portable `LOCK*.txt`-Dateisperren für mehrere Agenten -- das Koordinationsprimitiv hinter race-freien Parallel-Workspaces (`INV-SYNC-04`) |
-| [ellmos-scheduler](https://github.com/ellmos-ai/ellmos-scheduler) | `ellmos-ai` | Cron-, Intervall- und Task-Engine mit Lauf-Belegen -- startet Chains unbeaufsichtigt nach Zeitplan |
-| [policy-registry](https://github.com/ellmos-ai/policy-registry) | `ellmos-ai` | Local-first Zeigerregister für Regeln, Policies und Entscheidungen mit SHA-256-Quellbezug |
-| [system-explorer](https://github.com/ellmos-ai/system-explorer) | `ellmos-ai` | Belegbasierte Systemkarten für Funktionen, Träger, Einstiegspunkte und Architekturdrift -- hilfreich, wenn eine Chain fremden Code anfasst |
-| [sqlite-transit-sync](https://github.com/ellmos-ai/sqlite-transit-sync) | `ellmos-ai` | Local-first SQLite-Synchronisation über geprüfte Snapshots -- trägt Chain-Zustand zwischen Rechnern |
+| [COMA](https://github.com/open201miles/coma) | `ellmos-ai` | Lebenszyklus-Schicht für Agenten (Prozessstart, Dateiprotokoll, Statusabfrage) -- die optionale Provider-Bridge, die Codex und Agy als Chain-Backends ergänzt |
+| [swarm_ai](https://github.com/open201miles/swarm_ai) | `ellmos-ai` | Parallele Agenten-Orchestrierung mit Konsensabstimmung und Boss-Worker-Mustern -- dasselbe Problem ohne sequentielle Ketten gelöst |
+| [clutch](https://github.com/open201miles/clutch) | `ellmos-ai` | Anbieterneutraler LLM-Router; liefert die optionale Fähigkeit `routing.default`, die dieses Modul in `ellmos-module.v2.json` deklariert |
+| [task-master](https://github.com/open201miles/task-master) | `ellmos-ai` | Deterministische Aufgabenauswahl -- entscheidet, was ein Worker-Link als Nächstes anfasst, statt es dem Modell zu überlassen |
+| [lock-master](https://github.com/open201miles/lock-master) | `ellmos-ai` | Portable `LOCK*.txt`-Dateisperren für mehrere Agenten -- das Koordinationsprimitiv hinter race-freien Parallel-Workspaces (`INV-SYNC-04`) |
+| [ellmos-scheduler](https://github.com/open201miles/201miles-scheduler) | `ellmos-ai` | Cron-, Intervall- und Task-Engine mit Lauf-Belegen -- startet Chains unbeaufsichtigt nach Zeitplan |
+| [policy-registry](https://github.com/open201miles/policy-registry) | `ellmos-ai` | Local-first Zeigerregister für Regeln, Policies und Entscheidungen mit SHA-256-Quellbezug |
+| [system-explorer](https://github.com/open201miles/system-explorer) | `ellmos-ai` | Belegbasierte Systemkarten für Funktionen, Träger, Einstiegspunkte und Architekturdrift -- hilfreich, wenn eine Chain fremden Code anfasst |
+| [sqlite-transit-sync](https://github.com/open201miles/sqlite-transit-sync) | `ellmos-ai` | Local-first SQLite-Synchronisation über geprüfte Snapshots -- trägt Chain-Zustand zwischen Rechnern |
 | [rinnsal](https://github.com/ellmos-ai/rinnsal) | `ellmos-ai` | Leichtgewichtige Agenten-Infrastruktur, die `llmauto` als Chain-Automationsmodul einbettet |
 | [automizer-for-claude-desktop](https://github.com/dev-bricks/automizer-for-claude-desktop) | `dev-bricks` | Inoffizielles Werkzeug für die geplanten Aufgaben der Claude-Desktop-App -- das GUI-Gegenstück zu dieser CLI-Automation |
 | [open-bricks](https://github.com/open-bricks) | `open-bricks` | Dachorganisations-Profil der Local-first-Werkzeugfamilien |
@@ -565,7 +565,7 @@ MarbleRun (`llmauto`) besitzt null verpflichtende externe Laufzeit-Abhängigkeit
 
 Alle optionalen und Entwicklungs-Tools sind 100% permissiv lizenziert:
 - **Kern-Engine:** 100% Python Standard Library ([PSFL-2.0](https://docs.python.org/3/license.html)) -- null externe Pakete zur Laufzeit.
-- **Optionale Provider-Bridge:** [`coma`](https://github.com/ellmos-ai/coma) ([MIT](https://github.com/ellmos-ai/coma/blob/main/LICENSE)) für Codex- und Agy-Adapter.
+- **Optionale Provider-Bridge:** [`coma`](https://github.com/open201miles/coma) ([MIT](https://github.com/open201miles/coma/blob/main/LICENSE)) für Codex- und Agy-Adapter.
 - **Testing & QA:** [`pytest`](https://github.com/pytest-dev/pytest) (MIT), [`ruff`](https://github.com/astral-sh/ruff) (MIT / Apache-2.0), [`setuptools`](https://github.com/pypa/setuptools) (MIT) und [`setuptools-scm`](https://github.com/pypa/setuptools-scm) (MIT).
 
 Keine Copyleft-, GPL- oder AGPL-Bestandteile. Detaillierte Nachweise und Lizenztexte befinden sich in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md). Die formale Urheberrechtsnotiz liegt unter [NOTICE](NOTICE).
@@ -580,7 +580,7 @@ MarbleRun garantiert strikte Local-First-Sicherheitsgrenzen:
 - **Standardrechte des Agenten:** Die mitgelieferte `config.json` startet die Agenten-CLI mit `Read`, `Edit`, `Write`, `Bash`, `Glob`, `Grep` im Modus `dontAsk` und 7200 Sekunden Zeitlimit. Das ist für unbeaufsichtigte Chains gewollt und ist keine Sandbox -- vor dem Einsatz auf wichtigen Verzeichnissen enger fassen.
 - **RunAsInvoker Isolation:** Läuft im unprivilegierten Benutzerkontext ohne Administrator-Rechte oder Daemons.
 - **Unterstützte Versionen & Reaktionsziele:** Version 0.1.x wird aktiv unterstützt. Die 48 Stunden Erstantwort und die 5 Werktage Triage sind Best-Effort-Ziele eines unentgeltlichen Ein-Personen-Projekts, keine vertragliche Zusage.
-- **Sicherheitsmeldungen:** Vertrauliche Meldungen laufen über [GitHub Security Advisories](https://github.com/ellmos-ai/MarbleRun/security/advisories/new) (vertrauliches Meldeverfahren ist aktiviert). Das Projekt veröffentlicht kein Sicherheitspostfach; die früher genannten E-Mail-Adressen werden nicht als bestätigte Meldekanäle angeboten. Details: [SECURITY.md](SECURITY.md).
+- **Sicherheitsmeldungen:** Vertrauliche Meldungen laufen über [GitHub Security Advisories](https://github.com/open201miles/marblerun/security/advisories/new) (vertrauliches Meldeverfahren ist aktiviert). Das Projekt veröffentlicht kein Sicherheitspostfach; die früher genannten E-Mail-Adressen werden nicht als bestätigte Meldekanäle angeboten. Details: [SECURITY.md](SECURITY.md).
 
 ---
 

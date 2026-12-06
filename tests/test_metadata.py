@@ -39,11 +39,11 @@ def test_pyproject_metadata_integrity():
     assert project.get("license") == "MIT"
     assert project.get("license-files") == ["LICENSE", "NOTICE", "THIRD_PARTY_LICENSES.md", "THIRD_PARTY_LICENSES.txt"]
     assert "urls" in project
-    assert project["urls"].get("Homepage") == "https://github.com/ellmos-ai/MarbleRun"
-    assert project["urls"].get("Repository") == "https://github.com/ellmos-ai/MarbleRun"
-    assert project["urls"].get("Issues") == "https://github.com/ellmos-ai/MarbleRun/issues"
-    assert project["urls"].get("Documentation") == "https://github.com/ellmos-ai/MarbleRun#readme"
-    assert project["urls"].get("Changelog") == "https://github.com/ellmos-ai/MarbleRun/blob/main/CHANGELOG.md"
+    assert project["urls"].get("Homepage") == "https://github.com/open201miles/marblerun"
+    assert project["urls"].get("Repository") == "https://github.com/open201miles/marblerun"
+    assert project["urls"].get("Issues") == "https://github.com/open201miles/marblerun/issues"
+    assert project["urls"].get("Documentation") == "https://github.com/open201miles/marblerun#readme"
+    assert project["urls"].get("Changelog") == "https://github.com/open201miles/marblerun/blob/main/CHANGELOG.md"
 
     classifiers = project.get("classifiers", [])
     assert "Operating System :: OS Independent" in classifiers
@@ -89,7 +89,7 @@ def test_security_policy_bilingual_integrity():
     assert "## Deutsch" in sec_text
     assert "Zero-Egress" in sec_text or "zero-egress" in sec_text.lower()
     assert "Non-Elevation" in sec_text
-    assert "https://github.com/ellmos-ai/MarbleRun/security/advisories/new" in sec_text
+    assert "https://github.com/open201miles/marblerun/security/advisories/new" in sec_text
 
     # A reporting channel has to be reachable. Measured 2026-10-23 against 1.1.1.1:
     # ellmos.ai and open-bricks.org have no NS record at all, lukasgeiger.com publishes
@@ -120,8 +120,8 @@ def test_ellmos_module_manifest_validity():
     assert manifest.get("status") == "active"
     assert manifest.get("visibility") == "public"
     assert manifest.get("source_of_truth", {}).get("repository") in (
-        "https://github.com/ellmos-ai/marblerun",
-        "https://github.com/ellmos-ai/MarbleRun",
+        "https://github.com/open201miles/marblerun",
+        "https://github.com/open201miles/marblerun",
     )
 
 
@@ -150,7 +150,7 @@ def test_llms_txt_and_badge_discovery_parity():
     assert re.search(r"Last-checked: \d{4}-\d{2}-\d{2}", llms_text), (
         "llms.txt must carry a well-formed Last-checked timestamp"
     )
-    assert any(repo in llms_text for repo in ("https://github.com/ellmos-ai/marblerun", "https://github.com/ellmos-ai/MarbleRun"))
+    assert any(repo in llms_text for repo in ("https://github.com/open201miles/marblerun", "https://github.com/open201miles/marblerun"))
     assert "llmauto" in llms_text
 
 
@@ -246,7 +246,7 @@ def test_readme_sibling_ecosystem_matrix():
     # Every linked repository must be reachable for an outside reader. Checked against the
     # GitHub API on 2026-10-23: dev-bricks/automation-master and entertain-and-more/CuteStrike
     # are private, file-bricks/FileCommander does not exist (the real one is
-    # ellmos-ai/ellmos-filecommander-mcp), and coma lives in ellmos-ai, not dev-bricks.
+    # open201miles/filecommander-mcp), and coma lives in ellmos-ai, not dev-bricks.
     # These four links sat in both READMEs and were required by this very test.
     forbidden_links = [
         "github.com/dev-bricks/automation-master",
@@ -549,7 +549,7 @@ def test_pyproject_notice_url_and_norecursedirs():
     data = tomllib.loads(pyproject_file.read_text(encoding="utf-8"))
     urls = data.get("project", {}).get("urls", {})
     assert "Notice" in urls
-    assert urls["Notice"] == "https://github.com/ellmos-ai/MarbleRun/blob/main/NOTICE"
+    assert urls["Notice"] == "https://github.com/open201miles/marblerun/blob/main/NOTICE"
 
     pytest_ini = data.get("tool", {}).get("pytest", {}).get("ini_options", {})
     norecursedirs = pytest_ini.get("norecursedirs", [])
