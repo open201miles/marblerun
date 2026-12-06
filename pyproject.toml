@@ -54,19 +54,19 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/ellmos-ai/MarbleRun"
-Repository = "https://github.com/ellmos-ai/MarbleRun"
-Issues = "https://github.com/ellmos-ai/MarbleRun/issues"
-Documentation = "https://github.com/ellmos-ai/MarbleRun#readme"
-Changelog = "https://github.com/ellmos-ai/MarbleRun/blob/main/CHANGELOG.md"
-Security = "https://github.com/ellmos-ai/MarbleRun/blob/main/SECURITY.md"
-Notice = "https://github.com/ellmos-ai/MarbleRun/blob/main/NOTICE"
-Contributing = "https://github.com/ellmos-ai/MarbleRun/blob/main/CONTRIBUTING.md"
-"Third-Party Licenses" = "https://github.com/ellmos-ai/MarbleRun/blob/main/THIRD_PARTY_LICENSES.md"
-"Third-Party Licenses (Text)" = "https://github.com/ellmos-ai/MarbleRun/blob/main/THIRD_PARTY_LICENSES.txt"
-"Level 1 SBOM" = "https://github.com/ellmos-ai/MarbleRun/blob/main/THIRD_PARTY_LICENSES.txt"
-"Plain-Text License" = "https://github.com/ellmos-ai/MarbleRun/blob/main/LICENSE"
-"Marketing Log" = "https://github.com/ellmos-ai/MarbleRun/blob/main/MARKETING-LOG.txt"
+Homepage = "https://github.com/open201miles/marblerun"
+Repository = "https://github.com/open201miles/marblerun"
+Issues = "https://github.com/open201miles/marblerun/issues"
+Documentation = "https://github.com/open201miles/marblerun#readme"
+Changelog = "https://github.com/open201miles/marblerun/blob/main/CHANGELOG.md"
+Security = "https://github.com/open201miles/marblerun/blob/main/SECURITY.md"
+Notice = "https://github.com/open201miles/marblerun/blob/main/NOTICE"
+Contributing = "https://github.com/open201miles/marblerun/blob/main/CONTRIBUTING.md"
+"Third-Party Licenses" = "https://github.com/open201miles/marblerun/blob/main/THIRD_PARTY_LICENSES.md"
+"Third-Party Licenses (Text)" = "https://github.com/open201miles/marblerun/blob/main/THIRD_PARTY_LICENSES.txt"
+"Level 1 SBOM" = "https://github.com/open201miles/marblerun/blob/main/THIRD_PARTY_LICENSES.txt"
+"Plain-Text License" = "https://github.com/open201miles/marblerun/blob/main/LICENSE"
+"Marketing Log" = "https://github.com/open201miles/marblerun/blob/main/MARKETING-LOG.txt"
 "Parent Organization" = "https://github.com/ellmos-ai"
 "Umbrella Ecosystem" = "https://github.com/open-bricks"
 
@@ -80,7 +80,7 @@ test = [
     "ruff>=0.5.0",
     "tomli; python_version < \"3.11\"",
 ]
-providers = ["coma @ git+https://github.com/ellmos-ai/coma.git"]
+providers = ["coma @ git+https://github.com/open201miles/coma.git"]
 
 # Das Repo-Root IST das Paket (kein llmauto/-Unterordner, kein src-Layout):
 # package-dir mappt "llmauto" auf ".", Subpackages werden explizit gelistet.

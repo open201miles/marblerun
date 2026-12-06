@@ -40,7 +40,7 @@ MarbleRun (`llmauto`) is an open-source, local-first LLM automation and agent-ch
 If you discover a security vulnerability or potential privacy leak in MarbleRun, please report it responsibly:
 
 1. **Do NOT open a public issue.**
-2. **Preferred:** Submit a confidential advisory via [GitHub Private Vulnerability Reporting](https://github.com/ellmos-ai/MarbleRun/security/advisories/new).
+2. **Preferred:** Submit a confidential advisory via [GitHub Private Vulnerability Reporting](https://github.com/open201miles/marblerun/security/advisories/new).
 3. **There is currently no e-mail channel.** Earlier revisions of this policy offered
    `security@ellmos.ai`, `security@open-bricks.org`, `lukas@open-bricks.org` and
    `support@lukasgeiger.com`. They are not offered as verified reporting channels.
@@ -88,7 +88,7 @@ MarbleRun (`llmauto`) ist ein quelloffenes, Local-First Automatisierungs- und Ag
 Falls Sie eine Sicherheitslücke oder ein Datenschutzproblem entdecken:
 
 1. **Eröffnen Sie KEIN öffentliches GitHub-Issue.**
-2. **Bevorzugt:** Nutzen Sie das vertrauliche [GitHub Private Vulnerability Reporting](https://github.com/ellmos-ai/MarbleRun/security/advisories/new).
+2. **Bevorzugt:** Nutzen Sie das vertrauliche [GitHub Private Vulnerability Reporting](https://github.com/open201miles/marblerun/security/advisories/new).
 3. **Ein E-Mail-Kanal besteht derzeit nicht.** Frühere Fassungen dieser Richtlinie nannten
    `security@ellmos.ai`, `security@open-bricks.org`, `lukas@open-bricks.org` und
    `support@lukasgeiger.com`. Sie werden nicht als bestätigte Meldekanäle angeboten.

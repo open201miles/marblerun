@@ -1,6 +1,6 @@
 # Third-Party Licenses & Transparency Notice (Level 1 SBOM)
 
-> **Project:** `ellmos-ai/marblerun` (llmauto)
+> **Project:** `open201miles/marblerun` (llmauto)
 > **Audited:** 2026-10-23
 > **Repository License:** [MIT License](LICENSE)
 > **Repository Attribution Notice:** [NOTICE](NOTICE)
@@ -21,13 +21,13 @@ All direct, optional, and development dependencies utilized across `MarbleRun` a
 |:---|:---|:---|:---|
 | `INV-LOCAL-01` | **Local state; no enforced Zero-Egress** | Local orchestration; provider/tool traffic is not blocked; optional Telegram notifier | [PSFL-2.0](https://docs.python.org/3/license.html) |
 | `INV-SEC-02` | **Non-Elevation (`RunAsInvoker`)** | Executes entirely in unprivileged user space; forbids root or administrator elevation | [MIT](LICENSE) |
-| `INV-GATE-03` | **Multi-Provider Fail-Closed** | Strict backend validation; unconfigured providers fail closed immediately | [MIT](https://github.com/ellmos-ai/coma) |
+| `INV-GATE-03` | **Multi-Provider Fail-Closed** | Strict backend validation; unconfigured providers fail closed immediately | [MIT](https://github.com/open201miles/coma) |
 | `INV-SYNC-04` | **Race-Free Parallel Workers** | Isolated per-link workspaces prevent concurrent handoff file collisions | [PSFL-2.0](https://docs.python.org/3/license.html) |
 | `INV-CONT-05` | **Anti-Starvation Skip Guard** | Automatic handoff restoration if an agent produces an empty or degenerate output | [PSFL-2.0](https://docs.python.org/3/license.html) |
 | `INV-STATE-06` | **Transparent State Machine** | Human-readable Markdown and plain-text state files (`status.txt`, `handoff.md`) | [MIT](LICENSE) |
 | `INV-PROC-07` | **Safe Process Scoping** | Subprocesses spawned via argument vectors (`shell=False`), preventing shell injection | [PSFL-2.0](https://docs.python.org/3/license.html) |
 | `INV-CI-08` | **Multi-OS CI Matrix** | Automated GitHub Actions testing across Linux, Windows, macOS, Python 3.10-3.13 | [MIT / Apache-2.0](https://github.com/astral-sh/ruff) |
-| `INV-CONC-09` | **Strict Concurrency Gate** | `concurrency: cancel-in-progress` prevents overlapping or race-conditioned CI builds | [MIT](https://github.com/ellmos-ai/MarbleRun) |
+| `INV-CONC-09` | **Strict Concurrency Gate** | `concurrency: cancel-in-progress` prevents overlapping or race-conditioned CI builds | [MIT](https://github.com/open201miles/marblerun) |
 | `INV-SLA-10` | **Cryptographic Audit & SLA** | Best-effort targets: 48h acknowledgment, 5 business days triage assessment | [SECURITY.md](SECURITY.md) |
 
 ---
@@ -52,7 +52,7 @@ All direct, optional, and development dependencies utilized across `MarbleRun` a
 
 | Package | Role / Functional Scope | License | Project Repository / Upstream |
 |:---|:---|:---|:---|
-| **coma** (optional) | Multi-provider LLM CLI orchestrator & adapter framework (Claude, Codex, Agy) | [MIT](https://github.com/ellmos-ai/coma/blob/main/LICENSE) | [ellmos-ai/coma](https://github.com/ellmos-ai/coma) |
+| **coma** (optional) | Multi-provider LLM CLI orchestrator & adapter framework (Claude, Codex, Agy) | [MIT](https://github.com/open201miles/coma/blob/main/LICENSE) | [open201miles/coma](https://github.com/open201miles/coma) |
 
 ---
 
