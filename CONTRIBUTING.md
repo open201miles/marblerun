@@ -51,6 +51,7 @@ git diff -G"version = "
 - Keep provider API keys, tokens, and private credentials strictly outside the repository.
 - Ensure all 10 governance invariants (`INV-LOCAL-01` to `INV-SLA-10`) remain VERIFIED.
 - Pull requests must target the `main` branch.
+- Follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ### 4. License
 By contributing to `MarbleRun`, you agree that your contributions will be licensed under the [MIT License](LICENSE).
@@ -104,6 +105,7 @@ git diff -G"version = "
 - Niemals API-Schlüssel, Passwörter oder persönliche Tokens im Repository committen.
 - Sicherstellen, dass alle 10 Invarianten (`INV-LOCAL-01` bis `INV-SLA-10`) unverletzt bleiben.
 - Pull Requests richten sich stets an den Branch `main`.
+- Es gilt der [Verhaltenskodex](CODE_OF_CONDUCT.md).
 
 ### 4. Lizenz
 Mit dem Einreichen von Beiträgen erklärst du dich damit einverstanden, dass deine Beiträge unter der [MIT-Lizenz](LICENSE) veröffentlicht werden.

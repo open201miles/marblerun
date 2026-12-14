@@ -149,8 +149,8 @@ negligence (grobe Fahrlassigkeit). Any further statutory warranty or liability
 is disclaimed to the maximum extent permitted by applicable law.
 
 Coordinated Vulnerability Disclosure & SLA:
-Security issues may be reported confidentially to security@ellmos.ai,
-security@open-bricks.org, or support@lukasgeiger.com.
+Security issues may be reported confidentially via GitHub Private Vulnerability
+Reporting (see SECURITY.md); there is no monitored security mailbox.
 Best-effort targets: response within 48 hours; triage within 5 business days.
 
 

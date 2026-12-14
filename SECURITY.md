@@ -41,11 +41,7 @@ If you discover a security vulnerability or potential privacy leak in MarbleRun,
 
 1. **Do NOT open a public issue.**
 2. **Preferred:** Submit a confidential advisory via [GitHub Private Vulnerability Reporting](https://github.com/open201miles/marblerun/security/advisories/new).
-3. **There is currently no e-mail channel.** Earlier revisions of this policy offered
-   `security@ellmos.ai`, `security@open-bricks.org`, `lukas@open-bricks.org` and
-   `support@lukasgeiger.com`. They are not offered as verified reporting channels.
-   A current DNS snapshot cannot establish historical delivery or receipt, and an absent
-   MX record alone does not establish non-delivery (RFC 5321 §5.1). Private vulnerability
+3. **There is currently no e-mail channel** and no monitored security mailbox. Private vulnerability
    reporting is enabled on this repository and is the designated channel. If you cannot use it, open a public issue
    that says only that you have a security finding and asks for a private channel -- do
    not include any details there.
@@ -89,11 +85,7 @@ Falls Sie eine Sicherheitslücke oder ein Datenschutzproblem entdecken:
 
 1. **Eröffnen Sie KEIN öffentliches GitHub-Issue.**
 2. **Bevorzugt:** Nutzen Sie das vertrauliche [GitHub Private Vulnerability Reporting](https://github.com/open201miles/marblerun/security/advisories/new).
-3. **Ein E-Mail-Kanal besteht derzeit nicht.** Frühere Fassungen dieser Richtlinie nannten
-   `security@ellmos.ai`, `security@open-bricks.org`, `lukas@open-bricks.org` und
-   `support@lukasgeiger.com`. Sie werden nicht als bestätigte Meldekanäle angeboten.
-   Eine aktuelle DNS-Messung belegt keine historische Zustellung oder Nichtzustellung;
-   ein fehlender MX-Eintrag allein beweist keine Unzustellbarkeit (RFC 5321 §5.1).
+3. **Ein E-Mail-Kanal besteht derzeit nicht**, es gibt kein überwachtes Sicherheitspostfach.
    Das vertrauliche Meldeverfahren von GitHub ist für dieses Repository aktiviert und
    ist der vorgesehene Kanal. Wer es nicht nutzen kann, eröffnet ein öffentliches Issue, das
    ausschließlich mitteilt, dass ein Sicherheitsfund vorliegt, und um einen vertraulichen
