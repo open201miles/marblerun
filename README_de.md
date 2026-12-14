@@ -619,6 +619,7 @@ MarbleRun/                     # Die Repo-Wurzel IST das Paket: pyproject mappt 
 ├── MARKETING-LOG.txt          # Discoverability-Log & SEO-Suchbegriffe
 ├── SECURITY.md                # Zweisprachige Sicherheitsrichtlinie & SLAs
 ├── CONTRIBUTING.md            # Zweisprachiger Mitwirkungsleitfaden
+├── CODE_OF_CONDUCT.md         # Zweisprachiger Verhaltenskodex & Kontaktanfrage
 ├── llms.txt                   # Maschinenlesbarer KI-Agenten-Index
 └── pyproject.toml             # PEP 621 Paketmanifest & Ruff-Konfiguration
 ```

@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### Dead Contact Addresses Removed, Code of Conduct Added (2026-12-14)
+
+- **Undeliverable contact addresses removed:** `SECURITY.md` (EN/DE) no longer lists the retired security and maintainer mailboxes, not even as "not a channel"; it states that there is no monitored security mailbox. `THIRD_PARTY_LICENSES.txt` points to GitHub private vulnerability reporting, which is enabled for this repository.
+- **`CODE_OF_CONDUCT.md` (new, EN/DE):** the repository had no code of conduct. Conduct concerns go through a detail-free "Conduct contact request" issue; security vulnerabilities follow `SECURITY.md`. Linked from `CONTRIBUTING.md` and the README file trees.
+- **Tests:** `test_security_policy_bilingual_integrity` now forbids the dead addresses in all contact documents; `test_security_policy_slas_and_contacts` checks the code-of-conduct contact path. No new test functions, so the documented test count is unchanged.
+
 ### Pfad B Discoverability, State Machine Diagram, Flat Root Architecture Tree Alignment & Badges Currency (2026-10-31) [G 2026-10-31]
 
 - **Version-Freeze Disziplin (`T-20260920-167562623`):** Single-source package version `0.1.3` strictly frozen across `__init__.py`, `pyproject.toml`, Shields.io badges, and manifests; zero version-bump.

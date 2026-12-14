@@ -653,6 +653,7 @@ MarbleRun/                     # The repository root IS the package: pyproject m
 ├── MARKETING-LOG.txt          # Discoverability log & SEO queries
 ├── SECURITY.md                # Bilingual security policy & SLA commitments
 ├── CONTRIBUTING.md            # Bilingual contribution workflow
+├── CODE_OF_CONDUCT.md         # Bilingual code of conduct & conduct contact request
 ├── llms.txt                   # Machine-readable AI agent index & sitemap
 └── pyproject.toml             # PEP 621 package manifest & ruff configuration
 ```

@@ -95,16 +95,13 @@ def test_security_policy_bilingual_integrity():
     # ellmos.ai and open-bricks.org have no NS record at all, lukasgeiger.com publishes
     # no MX record. This snapshot does not prove historical delivery or non-delivery.
     # If one of them is named again, the policy must say that it is not a channel.
-    for dead in (
-        "security@ellmos.ai",
-        "security@open-bricks.org",
-        "lukas@open-bricks.org",
-        "support@lukasgeiger.com",
-    ):
-        if dead in sec_text:
-            assert "no e-mail channel" in sec_text.lower(), (
-                f"{dead} must not be offered as a verified reporting channel"
-            )
+    # Since 2026-12-14 the dead addresses are not named at all, in any contact document.
+    for rel in ("SECURITY.md", "CODE_OF_CONDUCT.md", "CONTRIBUTING.md", "README.md",
+                "README_de.md", "THIRD_PARTY_LICENSES.md", "THIRD_PARTY_LICENSES.txt"):
+        text = (REPO_ROOT / rel).read_text(encoding="utf-8")
+        for domain in ("@ellmos.ai", "@open-bricks.org", "@lukasgeiger.com"):
+            assert domain not in text, f"Undeliverable {domain} contact in {rel}"
+    assert "no e-mail channel" in sec_text.lower()
 
 
 def test_ellmos_module_manifest_validity():
@@ -328,13 +325,19 @@ def test_readme_quick_navigation_anchors():
 
 
 def test_security_policy_slas_and_contacts():
-    """Verify SECURITY.md includes supported versions, SLAs, and security@open-bricks.org."""
+    """Verify SECURITY.md includes supported versions, SLAs, the reporting channel and the CoC contact path."""
     sec_text = (REPO_ROOT / "SECURITY.md").read_text(encoding="utf-8")
     assert "security/advisories/new" in sec_text, "SECURITY.md must name a working reporting channel"
     assert "48 hours" in sec_text or "48 Stunden" in sec_text
     assert "5 business days" in sec_text or "5 Werktagen" in sec_text
     assert "Supported Versions" in sec_text
     assert "0.1.x" in sec_text
+
+    # Code of conduct: a working, detail-free contact path (added 2026-12-14).
+    coc_text = (REPO_ROOT / "CODE_OF_CONDUCT.md").read_text(encoding="utf-8")
+    assert coc_text.count("https://github.com/open201miles/marblerun/issues/new?title=Conduct%20contact%20request") == 2
+    assert "security/advisories/new" not in coc_text
+    assert "CODE_OF_CONDUCT.md" in (REPO_ROOT / "CONTRIBUTING.md").read_text(encoding="utf-8")
 
 
 def test_marketing_log_and_changelog_recency():
