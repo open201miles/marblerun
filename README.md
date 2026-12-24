@@ -13,21 +13,17 @@ This repository is not the confidential-computing project `edgelesssys/marblerun
 
 [![Version](https://img.shields.io/badge/version-0.1.3-blue.svg)](https://github.com/open201miles/marblerun)
 [![CI](https://github.com/open201miles/marblerun/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/marblerun/actions/workflows/tests.yml)
-[![Pytest](https://img.shields.io/badge/Pytest-187%20passed%20%7C%20100%25%20green-brightgreen.svg)]()
 [![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://python.org)
 [![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20Windows%20%7C%20macOS-blue.svg)](https://github.com/open201miles/marblerun)
 [![Code Style: Ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 [![Privacy](https://img.shields.io/badge/privacy-provider--dependent%20network-success.svg)](SECURITY.md)
 [![Security Policy](https://img.shields.io/badge/security-Local--First%20%7C%20Non--Elevation-blue.svg)](SECURITY.md)
-[![Security SLA](https://img.shields.io/badge/security%20SLA-best--effort%2048h%20%2F%205d%20triage-blue.svg)](SECURITY.md)
-[![Third-Party: Audited](https://img.shields.io/badge/third--party%20licenses-audited%20100%25%20permissive-success.svg)](THIRD_PARTY_LICENSES.md)
 [![Marketing Log](https://img.shields.io/badge/marketing%20log-active-blue.svg)](MARKETING-LOG.txt)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Organization](https://img.shields.io/badge/organization-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![Ecosystem](https://img.shields.io/badge/ecosystem-open--bricks-orange.svg)](https://github.com/open-bricks)
 [![Level 1 SBOM: Plain Text](https://img.shields.io/badge/Level%201%20SBOM-Plain%20Text-success.svg)](THIRD_PARTY_LICENSES.txt)
 [![Contributing Guidelines](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](CONTRIBUTING.md)
-[![Verified: 2026-10-23](https://img.shields.io/badge/Verified-2026--10--23-brightgreen.svg)]()
 [![LLM-Ready](https://img.shields.io/badge/LLM--Ready-llms.txt-blueviolet.svg)](llms.txt)
 
 ---
@@ -39,8 +35,8 @@ This repository is not the confidential-computing project `edgelesssys/marblerun
 | 01 | [Executive Summary & Core Identity](#what-is-llmauto) | [`#sec-01`](#sec-01) | Universal automation tool for autonomous LLM agent chains |
 | 02 | [Visual Showcase & System Architecture](#visual-showcase--system-architecture) | [`#sec-02`](#sec-02) | Mermaid execution loops and Four-View ASCII Topology Projection |
 | 03 | [Tactical Round Execution & Sequence Flow](#tactical-round-execution--sequence-flow) | [`#sec-03`](#sec-03) | Sequence diagram and handoff context pipeline |
-| 04 | [Target Personas & Discoverability Queries](#target-personas--discoverability-queries) | [`#sec-04`](#sec-04) | Core archetypes [PERSONA-01]..[PERSONA-04] and high-intent queries |
-| 05 | [Comparative Matrix vs. Alternatives](#comparative-matrix--alternatives) | [`#sec-05`](#sec-05) | 10-dimension comparison vs LangGraph, CrewAI, AutoGen, OpenClaw |
+| 04 | [Target Personas](#target-personas--discoverability-queries) | [`#sec-04`](#sec-04) | Core archetypes [PERSONA-01]..[PERSONA-04] |
+| 05 | [At a glance](#comparative-matrix--alternatives) | [`#sec-05`](#sec-05) | Key properties |
 | 06 | [Governance & Runtime Invariants Matrix](#governance--runtime-invariants-matrix) | [`#sec-06`](#sec-06) | 10 canonical security and runtime invariants INV-LOCAL-01..INV-SLA-10 |
 | 07 | [Chain Patterns & Role Matrix](#chain-patterns--role-matrix) | [`#sec-07`](#sec-07) | Worker, Reviewer, Controller, and multi-model configuration |
 | 08 | [Installation & Prerequisites](#installation--prerequisites) | [`#sec-08`](#sec-08) | Python 3.10+ and Claude Code CLI requirements |
@@ -52,15 +48,15 @@ This repository is not the confidential-computing project `edgelesssys/marblerun
 | 14 | [Security Policy & Operational Limits](#security-policy--operational-limits) | [`#sec-14`](#sec-14) | 48h response target, provider-dependent network, and vulnerability reporting |
 | 15 | [Repository Structure & Key Assets](#repository-structure--key-assets) | [`#sec-15`](#sec-15) | Folder structure, chains, prompts, templates, and runtime files |
 | 16 | [Development, Test Matrix & Verification](#development--test-matrix) | [`#sec-16`](#sec-16) | Pytest suite (187 passed | 100% green), ruff linter, and multi-OS CI matrix |
-| 17 | [Discovery Keywords & Disambiguation](#discovery--keywords--disambiguation) | [`#sec-17`](#sec-17) | Disambiguation from edgelesssys/marblerun and high-intent SEO |
+| 17 | [Disambiguation](#discovery--keywords--disambiguation) | [`#sec-17`](#sec-17) | Disambiguation from edgelesssys/marblerun |
 | 18 | [Statutory Notice, Liability Limitation & License (§ 521 BGB)](#statutory-notice--liability-limitation) | [`#sec-18`](#sec-18) | MIT license, § 521 BGB gratuitous lending disclaimer, and copyright |
 
 
 - [1. Executive Summary & Core Identity](#what-is-llmauto)
 - [2. Visual Showcase & System Architecture](#visual-showcase--system-architecture)
 - [3. Tactical Round Execution & Sequence Flow](#tactical-round-execution--sequence-flow)
-- [4. Target Personas & Discoverability Queries](#target-personas--discoverability-queries)
-- [5. Comparative Matrix vs. Alternatives](#comparative-matrix--alternatives)
+- [4. Target Personas](#target-personas--discoverability-queries)
+- [5. At a glance](#comparative-matrix--alternatives)
 - [6. Governance & Runtime Invariants Matrix](#governance--runtime-invariants-matrix)
 - [7. Chain Patterns & Role Matrix](#chain-patterns--role-matrix)
 - [8. Installation & Prerequisites](#installation--prerequisites)
@@ -72,7 +68,7 @@ This repository is not the confidential-computing project `edgelesssys/marblerun
 - [14. Security Policy & Operational Limits](#security-policy--operational-limits)
 - [15. Repository Structure & Key Assets](#repository-structure--key-assets)
 - [16. Development, Test Matrix & Verification](#development--test-matrix)
-- [17. Discovery Keywords & Disambiguation](#discovery--keywords--disambiguation)
+- [17. Disambiguation](#discovery--keywords--disambiguation)
 - [18. Statutory Notice, Liability Limitation & License (§ 521 BGB)](#statutory-notice--liability-limitation)
 
 > [!NOTE]
@@ -231,48 +227,44 @@ sequenceDiagram
 ---
 
 <a id="sec-04"></a><a id="target-personas--discoverability-queries"></a><a id="target-personas"></a>
-## 4. Target Personas & Discoverability Queries
+## 4. Target Personas
 
-| Persona ID | Target Audience | Primary Needs & Operational Pain Points | High-Intent Discoverability Queries |
-| :--- | :--- | :--- | :--- |
-| `[PERSONA-01]` | **Autonomous AI Agent Engineers & Chain Builders** | Requires unattended, cyclic multi-agent execution loops where workers, reviewers, and controllers collaborate for hours without manual prompt re-entry or session stalls. | `claude code agent chain runner`, `llmauto claude automation`, `unattended multi agent loop python`, `autonomous coding agent supervisor` |
-| `[PERSONA-02]` | **Multi-Agent Swarm & Handoff Architects** | Needs clean context passing between heterogeneous models (e.g. Sonnet worker, Opus reviewer, Haiku controller) with anti-starvation skip protection and baseline rollback. | `llm handoff file pattern python`, `worker reviewer controller multi agent loop`, `skip overwrite protection llm context`, `stateless agent handoff` |
-| `[PERSONA-03]` | **Enterprise Tooling, Safety & Governance Compliance Officers** | Needs to assess provider/tool data flows and any external controls required for offline operation, non-elevated user privilege (`RunAsInvoker`), permissive open-source licensing, and best-effort response targets. | `local first ai agent orchestration zero egress`, `runasinvoker llm automation framework`, `enterprise compliant agent chains python`, `permissive license ai agent runner` |
-| `[PERSONA-04]` | **Open-Source AI Tool Builders & Local-First Developers** | Demands lightweight, zero-dependency Python tooling that wraps local LLM CLIs directly via standard library primitives without requiring heavy heavyweight node or cloud dependencies. | `zero dependency llm orchestration python`, `claude cli wrapper python stdlib`, `lightweight agent chain framework`, `marble run ai agent loop` |
+| Persona ID | Target Audience | Primary Needs & Operational Pain Points |
+| :--- | :--- | :--- |
+| `[PERSONA-01]` | **Autonomous AI Agent Engineers & Chain Builders** | Requires unattended, cyclic multi-agent execution loops where workers, reviewers, and controllers collaborate for hours without manual prompt re-entry or session stalls. |
+| `[PERSONA-02]` | **Multi-Agent Swarm & Handoff Architects** | Needs clean context passing between heterogeneous models (e.g. Sonnet worker, Opus reviewer, Haiku controller) with anti-starvation skip protection and baseline rollback. |
+| `[PERSONA-03]` | **Enterprise Tooling, Safety & Governance Compliance Officers** | Needs to assess provider/tool data flows and any external controls required for offline operation, non-elevated user privilege (`RunAsInvoker`), permissive open-source licensing, and best-effort response targets. |
+| `[PERSONA-04]` | **Open-Source AI Tool Builders & Local-First Developers** | Demands lightweight, zero-dependency Python tooling that wraps local LLM CLIs directly via standard library primitives without requiring heavy heavyweight node or cloud dependencies. |
 
 ---
 
 <a id="sec-05"></a><a id="comparative-matrix--alternatives"></a><a id="see-also-openclaw"></a>
-## 5. Comparative Matrix vs. Alternatives
+## 5. At a glance
 
-| Architectural Dimension | `MarbleRun (llmauto)` | LangGraph / LangChain | CrewAI | AutoGen (Microsoft) | Invariant Alignment |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Runtime Dependencies** | **Zero** (100% Python standard library) | Heavy (hundreds of pip packages) | Heavy (Pydantic, LangChain stack) | Moderate-to-heavy dependency tree | `INV-LOCAL-01` |
-| **Privilege Model** | `RunAsInvoker` (unprivileged user space) | Unenforced script context | Process execution with loose sandbox | Docker / container-focused runtime | `INV-SEC-02` |
-| **Backend Isolation** | Multi-Provider Fail-Closed (Claude, Codex, Agy) | Dynamic provider switching with fallbacks | Provider abstraction with loose validation | Multi-provider with complex configuration | `INV-GATE-03` |
-| **Concurrency & Workers** | Race-Free per-worker handoff workspaces | Thread / async task pool | Asynchronous tasks with shared state | Conversation threads and event loops | `INV-SYNC-04` |
-| **Context Starvation Guard** | Anti-starvation skip detection & auto-restore | Missing (overwritten on empty output) | Retries upon failure | Conversational loop recovery | `INV-CONT-05` |
-| **State Persistence** | Transparent plain-text & Markdown files | SQLite / Postgres checkpointers | In-memory or proprietary SQLite state | In-memory or cache databases | `INV-STATE-06` |
-| **Invocation Safety** | Direct vector execution (`shell=False`) | Shell tools commonly enabled | Python execution tools available | Code execution environment | `INV-PROC-07` |
-| **Cross-Platform CI Matrix** | Automated Linux, Windows, macOS (3.10-3.13) | Standard CI matrix | Standard CI matrix | Multi-OS CI matrix | `INV-CI-08` |
-| **CI Concurrency Gate** | Strict `cancel-in-progress` gate | Standard workflow triggers | Standard workflow triggers | Concurrency controls | `INV-CONC-09` |
-| **Security Governance** | Best-effort 48h response target & advisory workflow | General open-source issue tracker | Venture-backed commercial SLA | Enterprise security reporting | `INV-SLA-10` |
+| Architectural Dimension | `MarbleRun (llmauto)` | Invariant Alignment |
+| :--- | :--- | :--- |
+| **Runtime Dependencies** | **Zero** (100% Python standard library) | `INV-LOCAL-01` |
+| **Privilege Model** | `RunAsInvoker` (unprivileged user space) | `INV-SEC-02` |
+| **Backend Isolation** | Multi-Provider Fail-Closed (Claude, Codex, Agy) | `INV-GATE-03` |
+| **Concurrency & Workers** | Race-Free per-worker handoff workspaces | `INV-SYNC-04` |
+| **Context Starvation Guard** | Anti-starvation skip detection & auto-restore | `INV-CONT-05` |
+| **State Persistence** | Transparent plain-text & Markdown files | `INV-STATE-06` |
+| **Invocation Safety** | Direct vector execution (`shell=False`) | `INV-PROC-07` |
+| **Cross-Platform CI Matrix** | Automated Linux, Windows, macOS (3.10-3.13) | `INV-CI-08` |
+| **CI Concurrency Gate** | Strict `cancel-in-progress` gate | `INV-CONC-09` |
+| **Security Governance** | Best-effort 48h response target & advisory workflow | `INV-SLA-10` |
 
-### Architectural Spotlight: MarbleRun vs. OpenClaw
+### Further properties
 
-MarbleRun makes LLMs act -- autonomous multi-agent chains where workers, reviewers, and controllers collaborate in loops. How does it compare to [OpenClaw](https://github.com/openclaw/openclaw)?
-
-| Dimension | **MarbleRun (llmauto)** | **OpenClaw** |
-|---|---|---|
-| **Focus** | Autonomous multi-agent orchestration -- make LLMs act | Personal AI assistant -- conversational gateway |
-| **Execution** | Multi-agent chains: Worker -> Reviewer -> Controller loops | Single-agent responding to messages |
-| **Autonomy** | Fully autonomous -- chains run for hours unattended (rounds, deadlines, shutdown conditions) | Reactive -- responds to user input, cron/webhooks for automation |
-| **Multi-model** | Mix Opus, Sonnet, Haiku in one chain with role-based assignment | Model selection per session, failover support |
-| **State** | Handoff files, round counters, persistent sessions (`continue` mode) | Session history with `/compact` summarization |
-| **Dependencies** | Zero -- pure Python stdlib + Claude Code CLI | Node.js 22+, numerous npm packages |
-| **License** | MIT | MIT |
-
-**In short:** OpenClaw connects LLMs to conversations. MarbleRun connects LLMs to each other -- creating autonomous work loops where agents collaborate, review, and iterate without human intervention.
+| Dimension | **MarbleRun (llmauto)** |
+|---|---|
+| **Focus** | Autonomous multi-agent orchestration -- make LLMs act |
+| **Execution** | Multi-agent chains: Worker -> Reviewer -> Controller loops |
+| **Autonomy** | Fully autonomous -- chains run for hours unattended (rounds, deadlines, shutdown conditions) |
+| **Multi-model** | Mix Opus, Sonnet, Haiku in one chain with role-based assignment |
+| **State** | Handoff files, round counters, persistent sessions (`continue` mode) |
+| **Dependencies** | Zero -- pure Python stdlib + Claude Code CLI |
+| **License** | MIT |
 
 ---
 
@@ -651,7 +643,7 @@ MarbleRun/                     # The repository root IS the package: pyproject m
 ├── THIRD_PARTY_LICENSES.md    # Level 1 SBOM & dependency compliance audit
 ├── THIRD_PARTY_LICENSES.txt   # Plain-text SBOM companion & full license texts
 ├── MARKETING-LOG.txt          # Discoverability log & SEO queries
-├── SECURITY.md                # Bilingual security policy & SLA commitments
+├── SECURITY.md                # Bilingual security policy & SLA goals
 ├── CONTRIBUTING.md            # Bilingual contribution workflow
 ├── CODE_OF_CONDUCT.md         # Bilingual code of conduct & conduct contact request
 ├── llms.txt                   # Machine-readable AI agent index & sitemap
@@ -692,18 +684,7 @@ The CI pipeline executes automatically via `.github/workflows/tests.yml` across:
 ---
 
 <a id="sec-17"></a><a id="discovery--keywords--disambiguation"></a><a id="best-search-phrases"></a>
-## 17. Discovery Keywords & Disambiguation
-
-Use these phrases when looking for the project in search engines, GitHub search, LLM tool indexes, or internal automation documentation:
-
-| Phrase | Why it matters |
-|---|---|
-| `ellmos MarbleRun` | Distinguishes this repo from confidential-computing and game projects named MarbleRun |
-| `llmauto Claude Code automation` | Finds the package and CLI name used in code |
-| `MarbleRun LLM agent chains` | Describes the central chain-execution pattern |
-| `local-first multi-agent orchestration Python` | Captures the zero-dependency local automation use case |
-| `Claude Code agent chain runner` | Matches users searching for unattended Claude Code worker/reviewer/controller loops |
-| `llmauto autonomous agent loop` | Combines the CLI/package name with the core automation pattern |
+## 17. Disambiguation
 
 ### Disambiguation Notice
 
