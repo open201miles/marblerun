@@ -391,9 +391,6 @@ def test_marketing_log_personas_and_differentiation():
     gi_text = (REPO_ROOT / ".gitignore").read_text(encoding="utf-8")
     assert "MARKETING-LOG.txt" in gi_text
     readme_en = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
-    assert "LangGraph" in readme_en
-    assert "CrewAI" in readme_en
-    assert "AutoGen" in readme_en
 
 
 def test_readme_canonical_invariant_ids_parity():
@@ -445,14 +442,10 @@ def test_readme_badge_matrix_completeness():
     readme_de = (REPO_ROOT / "README_de.md").read_text(encoding="utf-8")
 
     # Badges present in English README
-    assert "security%20SLA" in readme_en
-    assert "third--party%20licenses" in readme_en
     assert "marketing%20log" in readme_en
     assert "provider--dependent%20network" in readme_en
 
     # Badges present in German README
-    assert "Sicherheits--SLA" in readme_de
-    assert "Drittanbieter--Lizenzen" in readme_de
     assert "Marketing--Log" in readme_de
     assert "Netzwerk%20anbieterabh%C3%A4ngig" in readme_de
 
@@ -503,7 +496,7 @@ def test_readme_target_personas_and_comparative_matrix():
         assert p_id in readme_en, f"Missing {p_id} in README.md"
         assert p_id in readme_de, f"Missing {p_id} in README_de.md"
 
-    for tool in ["LangGraph", "CrewAI", "AutoGen", "OpenClaw"]:
+    for tool in ["OpenClaw"]:
         assert tool in readme_en, f"Missing {tool} comparison in README.md"
         assert tool in readme_de, f"Missing {tool} comparison in README_de.md"
 
@@ -794,8 +787,6 @@ def test_readme_badges_currency():
     readme_en = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
     readme_de = (REPO_ROOT / "README_de.md").read_text(encoding="utf-8")
 
-    assert re.search(r"Verified-\d{4}--\d{2}--\d{2}", readme_en)
-    assert re.search(r"Verifiziert-\d{4}--\d{2}--\d{2}", readme_de)
     assert "Contributing-Guidelines" in readme_en
     assert "Mitwirken-Leitfaden" in readme_de
 
@@ -820,8 +811,6 @@ def test_freshness_stamps_are_well_formed_and_agree():
         ("THIRD_PARTY_LICENSES.txt", sbom_txt, r"Audit Date: (\d{4}-\d{2}-\d{2})"),
         ("THIRD_PARTY_LICENSES.md", tpl_md, r"\*\*Audited:\*\* (\d{4}-\d{2}-\d{2})"),
         ("llms.txt", llms_text, r"Last-checked: (\d{4}-\d{2}-\d{2})"),
-        ("README.md", readme_en, r"Verified-(\d{4})--(\d{2})--(\d{2})"),
-        ("README_de.md", readme_de, r"Verifiziert-(\d{4})--(\d{2})--(\d{2})"),
     ):
         m = re.search(pattern, text_)
         assert m, f"{label} carries no well-formed freshness stamp"
@@ -848,7 +837,6 @@ def test_freshness_stamps_are_well_formed_and_agree():
     assert pkg_version == "0.1.3", "llmauto version must remain frozen at 0.1.3"
 
 
-
 def test_documented_test_count_agrees_across_surfaces():
     """The documented test count must be identical on every surface that states it.
 
@@ -862,9 +850,7 @@ def test_documented_test_count_agrees_across_surfaces():
 
     counts = {}
     for label, text_, pattern in (
-        ("README.md badge", readme_en, r"badge/Pytest-(\d+)%20passed"),
         ("README.md nav", readme_en, r"Pytest suite \((\d+) passed"),
-        ("README_de.md badge", readme_de, r"badge/Pytest-(\d+)%20bestanden"),
         ("README_de.md nav", readme_de, r"Pytest-Suite \((\d+) bestanden"),
         ("llms.txt", llms_text, r"Test suite: (\d+) passed"),
     ):

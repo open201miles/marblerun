@@ -13,21 +13,17 @@ Dieses Repository ist nicht das Confidential-Computing-Projekt `edgelesssys/marb
 
 [![Version](https://img.shields.io/badge/Version-0.1.3-blue.svg)](https://github.com/open201miles/marblerun)
 [![CI](https://github.com/open201miles/marblerun/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/marblerun/actions/workflows/tests.yml)
-[![Pytest](https://img.shields.io/badge/Pytest-187%20bestanden%20%7C%20100%25%20gr%C3%BCn-brightgreen.svg)]()
 [![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](https://python.org)
 [![Plattform](https://img.shields.io/badge/Plattform-Linux%20%7C%20Windows%20%7C%20macOS-blue.svg)](https://github.com/open201miles/marblerun)
 [![Code Style: Ruff](https://img.shields.io/badge/Code%20Style-ruff-000000.svg)](https://github.com/astral-sh/ruff)
 [![Datenschutz](https://img.shields.io/badge/Datenschutz-Netzwerk%20anbieterabh%C3%A4ngig-success.svg)](SECURITY.md)
 [![Sicherheitsrichtlinie](https://img.shields.io/badge/Sicherheit-Local--First%20%7C%20Non--Elevation-blue.svg)](SECURITY.md)
-[![Sicherheits-SLA](https://img.shields.io/badge/Sicherheits--SLA-Best--Effort%2048h%20%2F%205d%20Triage-blue.svg)](SECURITY.md)
-[![Drittanbieter Geprüft](https://img.shields.io/badge/Drittanbieter--Lizenzen-100%25%20permissiv-brightgreen.svg)](THIRD_PARTY_LICENSES.md)
 [![Marketing Log](https://img.shields.io/badge/Marketing--Log-aktiv-blue.svg)](MARKETING-LOG.txt)
 [![Lizenz](https://img.shields.io/badge/Lizenz-MIT-green.svg)](LICENSE)
 [![Organization](https://img.shields.io/badge/organization-ellmos--ai-blue.svg)](https://github.com/ellmos-ai)
 [![Ecosystem](https://img.shields.io/badge/ecosystem-open--bricks-orange.svg)](https://github.com/open-bricks)
 [![Level 1 SBOM: Textbegleiter](https://img.shields.io/badge/Level%201%20SBOM-Textbegleiter-success.svg)](THIRD_PARTY_LICENSES.txt)
 [![Mitwirken](https://img.shields.io/badge/Mitwirken-Leitfaden-blue.svg)](CONTRIBUTING.md)
-[![Verifiziert: 2026-10-23](https://img.shields.io/badge/Verifiziert-2026--10--23-brightgreen.svg)]()
 [![LLM-Ready](https://img.shields.io/badge/LLM--Ready-llms.txt-blueviolet.svg)](llms.txt)
 
 ---
@@ -40,7 +36,7 @@ Dieses Repository ist nicht das Confidential-Computing-Projekt `edgelesssys/marb
 | 02 | [Visuelle Galerie & Systemarchitektur](#visuelle-galerie--systemarchitektur) | [`#sec-02`](#sec-02) | Mermaid-Schleifen und Vier-Ansichten-ASCII-Topologieprojektion |
 | 03 | [Taktischer Rundenablauf & Sequenzdiagramm](#taktischer-rundenablauf--sequenzdiagramm) | [`#sec-03`](#sec-03) | Sequenzdiagramm und Handoff-Kontext-Pipeline |
 | 04 | [Zielgruppen & Discoverability-Suchanfragen](#zielgruppen--discoverability-suchanfragen) | [`#sec-04`](#sec-04) | Kernzielgruppen [PERSONA-01]..[PERSONA-04] und High-Intent-Suchbegriffe |
-| 05 | [Vergleichsmatrix vs. Alternativen](#vergleichsmatrix--alternativen) | [`#sec-05`](#sec-05) | 10-dimensionale Differenzierung vs. LangGraph, CrewAI, AutoGen, OpenClaw |
+| 05 | [Eigenschaften im Überblick](#vergleichsmatrix--alternativen) | [`#sec-05`](#sec-05) | Wichtigste Merkmale |
 | 06 | [Governance- & Laufzeit-Invariantenmatrix](#governance--laufzeit-invariantenmatrix) | [`#sec-06`](#sec-06) | 10 kanonische Invarianten INV-LOCAL-01..INV-SLA-10 im Überblick |
 | 07 | [Chain-Muster & Rollenmatrix](#chain-muster--rollenmatrix) | [`#sec-07`](#sec-07) | Worker, Reviewer, Controller und Multi-Modell-Konfiguration |
 | 08 | [Installation & Voraussetzungen](#installation--voraussetzungen) | [`#sec-08`](#sec-08) | Python 3.10+ und Claude Code CLI Anforderungen |
@@ -60,7 +56,7 @@ Dieses Repository ist nicht das Confidential-Computing-Projekt `edgelesssys/marb
 - [2. Visuelle Galerie & Systemarchitektur](#visuelle-galerie--systemarchitektur)
 - [3. Taktischer Rundenablauf & Sequenzdiagramm](#taktischer-rundenablauf--sequenzdiagramm)
 - [4. Zielgruppen & Discoverability-Suchanfragen](#zielgruppen--discoverability-suchanfragen)
-- [5. Vergleichsmatrix vs. Alternativen](#vergleichsmatrix--alternativen)
+- [5. Eigenschaften im Überblick](#vergleichsmatrix--alternativen)
 - [6. Governance- & Laufzeit-Invariantenmatrix](#governance--laufzeit-invariantenmatrix)
 - [7. Chain-Muster & Rollenmatrix](#chain-muster--rollenmatrix)
 - [8. Installation & Voraussetzungen](#installation--voraussetzungen)
@@ -233,44 +229,42 @@ sequenceDiagram
 <a id="sec-04"></a><a id="zielgruppen--discoverability-suchanfragen"></a><a id="zielgruppen"></a>
 ## 4. Zielgruppen & Discoverability-Suchanfragen
 
-| Persona ID | Zielgruppe | Primäre Anforderungen & Herausforderungen | High-Intent Suchanfragen |
-| :--- | :--- | :--- | :--- |
-| `[PERSONA-01]` | **Autonome KI-Agenten-Entwickler & Chain-Architekten** | Benötigen unbeaufsichtigte, zyklische Multi-Agenten-Ausführungsschleifen, in denen Worker, Reviewer und Controller stundenlang ohne manuelle Prompt-Eingabe zusammenarbeiten. | `claude code agent chain runner`, `llmauto claude automatisierung`, `unbeaufsichtigte multi agent schleife python`, `autonomer coding agent runner` |
-| `[PERSONA-02]` | **Multi-Agenten-Schwarm- & Handoff-Ingenieure** | Benötigen deterministische Kontextübergaben zwischen heterogenen Modellen (z. B. Sonnet Worker, Opus Reviewer, Haiku Controller) mit Skip-Schutz und Baseline-Rollback. | `llm handoff datei muster python`, `worker reviewer controller multi agent schleife`, `skip ueberschreibschutz llm kontext`, `stateless agent handoff` |
-| `[PERSONA-03]` | **Enterprise Tooling-, Compliance- & Governance-Beauftragte** | Prüfen Provider-/Werkzeugdatenflüsse und externe Kontrollen für einen Offline-Betrieb, privilegienfreie Benutzerausführung (`RunAsInvoker`), permissive Open-Source-Lizenzen und Best-Effort-Reaktionsziele. | `lokale ki agenten orchestrierung zero egress`, `runasinvoker llm automations framework`, `enterprise agenten ketten python`, `permissive lizenz ai agent runner` |
-| `[PERSONA-04]` | **Open-Source Tool-Entwickler & Local-First-Programmierer** | Wünschen schlanke, abhängigkeitsfreie Python-Werkzeuge, die lokale LLM-CLIs direkt über Standardbibliothek-Primitiven ohne schwere Frameworks ansteuern. | `zero dependency llm orchestrierung python`, `claude cli wrapper python stdlib`, `schlankes agent chain framework`, `kugelbahn ki agenten schleife` |
+| Persona ID | Zielgruppe | Primäre Anforderungen & Herausforderungen |
+| :--- | :--- | :--- |
+| `[PERSONA-01]` | **Autonome KI-Agenten-Entwickler & Chain-Architekten** | Benötigen unbeaufsichtigte, zyklische Multi-Agenten-Ausführungsschleifen, in denen Worker, Reviewer und Controller stundenlang ohne manuelle Prompt-Eingabe zusammenarbeiten. |
+| `[PERSONA-02]` | **Multi-Agenten-Schwarm- & Handoff-Ingenieure** | Benötigen deterministische Kontextübergaben zwischen heterogenen Modellen (z. B. Sonnet Worker, Opus Reviewer, Haiku Controller) mit Skip-Schutz und Baseline-Rollback. |
+| `[PERSONA-03]` | **Enterprise Tooling-, Compliance- & Governance-Beauftragte** | Prüfen Provider-/Werkzeugdatenflüsse und externe Kontrollen für einen Offline-Betrieb, privilegienfreie Benutzerausführung (`RunAsInvoker`), permissive Open-Source-Lizenzen und Best-Effort-Reaktionsziele. |
+| `[PERSONA-04]` | **Open-Source Tool-Entwickler & Local-First-Programmierer** | Wünschen schlanke, abhängigkeitsfreie Python-Werkzeuge, die lokale LLM-CLIs direkt über Standardbibliothek-Primitiven ohne schwere Frameworks ansteuern. |
 
 ---
 
 <a id="sec-05"></a><a id="vergleichsmatrix--alternativen"></a><a id="siehe-auch-openclaw"></a>
-## 5. Vergleichsmatrix vs. Alternativen
+## 5. Eigenschaften im Überblick
 
-| Architekturdimension | `MarbleRun (llmauto)` | LangGraph / LangChain | CrewAI | AutoGen (Microsoft) | Invarianten-Bezug |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Laufzeit-Abhängigkeiten** | **Null** (100% Python-Standardbibliothek) | Sehr hoch (hunderte Pip-Pakete) | Sehr hoch (Pydantic, LangChain Stack) | Moderat bis hoch | `INV-LOCAL-01` |
-| **Privilegienmodell** | `RunAsInvoker` (reiner unprivilegierter User-Mode) | Skriptkontext ohne Privilegien-Check | Prozessausführung mit loser Isolation | Container- und Docker-Fokus | `INV-SEC-02` |
-| **Backend-Isolation** | Multi-Provider Fail-Closed (Claude, Codex, Agy) | Dynamischer Provider-Wechsel mit Fallbacks | Provider-Abstraktion mit variabler Prüfung | Multi-Provider mit komplexer Konfiguration | `INV-GATE-03` |
-| **Nebenläufigkeit & Worker** | Rennfreie isolierte Worker-Arbeitsbereiche | Thread- / Async-Task-Pool | Asynchrone Tasks mit geteiltem State | Konversations-Threads & Event-Loops | `INV-SYNC-04` |
-| **Kontext-Hungerschutz** | Skip-Erkennung & automatischer Rollback | Nicht vorhanden (wird überschrieben) | Wiederholungsversuche bei Fehlern | Konversations-Rundenerholung | `INV-CONT-05` |
-| **Zustandspersistenz** | Transparente Text- & Markdown-Dateien | SQLite- / Postgres-Checkpointer | In-Memory oder proprietäres SQLite | In-Memory oder Cache-Datenbanken | `INV-STATE-06` |
-| **Prozessaufruf-Sicherheit** | Direkter Vektoraufruf (`shell=False`) | Shell-Tools häufig aktiviert | Python-Ausführungswerkzeuge verfügbar | Code-Ausführungsumgebung | `INV-PROC-07` |
-| **Multi-OS CI-Matrix** | Linux, Windows, macOS (Python 3.10-3.13) | Standard CI-Matrix | Standard CI-Matrix | Multi-OS CI-Matrix | `INV-CI-08` |
-| **CI Concurrency-Gate** | Strikter `cancel-in-progress` Gate | Standard Workflow-Trigger | Standard Workflow-Trigger | Concurrency Controls | `INV-CONC-09` |
-| **Sicherheitsgovernance** | Best-Effort-Ziel: 48h-Reaktion & Advisory-Prozess | Allgemeines Open-Source Issue-Tracking | Kommerzielles Startup-SLA | Enterprise-Sicherheitsmeldungen | `INV-SLA-10` |
+| Architekturdimension | `MarbleRun (llmauto)` | Invarianten-Bezug |
+| :--- | :--- | :--- |
+| **Laufzeit-Abhängigkeiten** | **Null** (100% Python-Standardbibliothek) | `INV-LOCAL-01` |
+| **Privilegienmodell** | `RunAsInvoker` (reiner unprivilegierter User-Mode) | `INV-SEC-02` |
+| **Backend-Isolation** | Multi-Provider Fail-Closed (Claude, Codex, Agy) | `INV-GATE-03` |
+| **Nebenläufigkeit & Worker** | Rennfreie isolierte Worker-Arbeitsbereiche | `INV-SYNC-04` |
+| **Kontext-Hungerschutz** | Skip-Erkennung & automatischer Rollback | `INV-CONT-05` |
+| **Zustandspersistenz** | Transparente Text- & Markdown-Dateien | `INV-STATE-06` |
+| **Prozessaufruf-Sicherheit** | Direkter Vektoraufruf (`shell=False`) | `INV-PROC-07` |
+| **Multi-OS CI-Matrix** | Linux, Windows, macOS (Python 3.10-3.13) | `INV-CI-08` |
+| **CI Concurrency-Gate** | Strikter `cancel-in-progress` Gate | `INV-CONC-09` |
+| **Sicherheitsgovernance** | Best-Effort-Ziel: 48h-Reaktion & Advisory-Prozess | `INV-SLA-10` |
 
-### Architektur-Spotlight: MarbleRun vs. OpenClaw
+### Weitere Eigenschaften
 
-MarbleRun bringt LLMs zum Handeln -- autonome Multi-Agenten-Ketten, in denen Worker, Reviewer und Controller in Schleifen zusammenarbeiten. Wie schneidet es im Vergleich zu [OpenClaw](https://github.com/openclaw/openclaw) ab?
-
-| Dimension | **MarbleRun (llmauto)** | **OpenClaw** |
-|---|---|---|
-| **Fokus** | Autonome Multi-Agenten-Orchestrierung -- LLMs handeln lassen | Persönlicher KI-Assistent -- Konversations-Gateway |
-| **Ausführung** | Multi-Agenten-Ketten: Worker -> Reviewer -> Controller Schleifen | Einzelagent reagiert auf Benutzereingaben |
-| **Autonomie** | Vollständig autonom -- Ketten laufen stundenlang unbeaufsichtigt | Reaktiv -- antwortet auf Nutzereingaben, Cron/Webhooks |
-| **Multi-Modell** | Opus, Sonnet, Haiku in einer Kette nach Rollen gemischt | Modellauswahl pro Sitzung, Failover-Support |
-| **Zustand** | Handoff-Dateien, Rundenzähler, persistente Sitzungen (`continue`) | Sitzungsverlauf mit `/compact`-Zusammenfassung |
-| **Abhängigkeiten** | Null -- reine Python-Standardbibliothek + Claude Code CLI | Node.js 22+, zahlreiche npm-Pakete |
-| **Lizenz** | MIT | MIT |
+| Dimension | **MarbleRun (llmauto)** |
+|---|---|
+| **Fokus** | Autonome Multi-Agenten-Orchestrierung -- LLMs handeln lassen |
+| **Ausführung** | Multi-Agenten-Ketten: Worker -> Reviewer -> Controller Schleifen |
+| **Autonomie** | Vollständig autonom -- Ketten laufen stundenlang unbeaufsichtigt |
+| **Multi-Modell** | Opus, Sonnet, Haiku in einer Kette nach Rollen gemischt |
+| **Zustand** | Handoff-Dateien, Rundenzähler, persistente Sitzungen (`continue`) |
+| **Abhängigkeiten** | Null -- reine Python-Standardbibliothek + Claude Code CLI |
+| **Lizenz** | MIT |
 
 **Kurz gesagt:** OpenClaw verbindet LLMs mit Konversationen. MarbleRun verbindet LLMs miteinander -- und schafft autonome Arbeitsschleifen, in denen Agenten ohne menschliches Eingreifen kollaborieren, prüfen und iterieren.
 
