@@ -496,9 +496,6 @@ def test_readme_target_personas_and_comparative_matrix():
         assert p_id in readme_en, f"Missing {p_id} in README.md"
         assert p_id in readme_de, f"Missing {p_id} in README_de.md"
 
-    for tool in ["OpenClaw"]:
-        assert tool in readme_en, f"Missing {tool} comparison in README.md"
-        assert tool in readme_de, f"Missing {tool} comparison in README_de.md"
 
 
 def test_mermaid_diagrams_no_semicolons():

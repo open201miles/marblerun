@@ -35,7 +35,7 @@ This repository is not the confidential-computing project `edgelesssys/marblerun
 | 01 | [Executive Summary & Core Identity](#what-is-llmauto) | [`#sec-01`](#sec-01) | Universal automation tool for autonomous LLM agent chains |
 | 02 | [Visual Showcase & System Architecture](#visual-showcase--system-architecture) | [`#sec-02`](#sec-02) | Mermaid execution loops and Four-View ASCII Topology Projection |
 | 03 | [Tactical Round Execution & Sequence Flow](#tactical-round-execution--sequence-flow) | [`#sec-03`](#sec-03) | Sequence diagram and handoff context pipeline |
-| 04 | [Target Personas & Discoverability Queries](#target-personas--discoverability-queries) | [`#sec-04`](#sec-04) | Core archetypes [PERSONA-01]..[PERSONA-04] and high-intent queries |
+| 04 | [Target Personas](#target-personas--discoverability-queries) | [`#sec-04`](#sec-04) | Core archetypes [PERSONA-01]..[PERSONA-04] |
 | 05 | [At a glance](#comparative-matrix--alternatives) | [`#sec-05`](#sec-05) | Key properties |
 | 06 | [Governance & Runtime Invariants Matrix](#governance--runtime-invariants-matrix) | [`#sec-06`](#sec-06) | 10 canonical security and runtime invariants INV-LOCAL-01..INV-SLA-10 |
 | 07 | [Chain Patterns & Role Matrix](#chain-patterns--role-matrix) | [`#sec-07`](#sec-07) | Worker, Reviewer, Controller, and multi-model configuration |
@@ -48,14 +48,14 @@ This repository is not the confidential-computing project `edgelesssys/marblerun
 | 14 | [Security Policy & Operational Limits](#security-policy--operational-limits) | [`#sec-14`](#sec-14) | 48h response target, provider-dependent network, and vulnerability reporting |
 | 15 | [Repository Structure & Key Assets](#repository-structure--key-assets) | [`#sec-15`](#sec-15) | Folder structure, chains, prompts, templates, and runtime files |
 | 16 | [Development, Test Matrix & Verification](#development--test-matrix) | [`#sec-16`](#sec-16) | Pytest suite (187 passed | 100% green), ruff linter, and multi-OS CI matrix |
-| 17 | [Discovery Keywords & Disambiguation](#discovery--keywords--disambiguation) | [`#sec-17`](#sec-17) | Disambiguation from edgelesssys/marblerun and high-intent SEO |
+| 17 | [Disambiguation](#discovery--keywords--disambiguation) | [`#sec-17`](#sec-17) | Disambiguation from edgelesssys/marblerun |
 | 18 | [Statutory Notice, Liability Limitation & License (§ 521 BGB)](#statutory-notice--liability-limitation) | [`#sec-18`](#sec-18) | MIT license, § 521 BGB gratuitous lending disclaimer, and copyright |
 
 
 - [1. Executive Summary & Core Identity](#what-is-llmauto)
 - [2. Visual Showcase & System Architecture](#visual-showcase--system-architecture)
 - [3. Tactical Round Execution & Sequence Flow](#tactical-round-execution--sequence-flow)
-- [4. Target Personas & Discoverability Queries](#target-personas--discoverability-queries)
+- [4. Target Personas](#target-personas--discoverability-queries)
 - [5. At a glance](#comparative-matrix--alternatives)
 - [6. Governance & Runtime Invariants Matrix](#governance--runtime-invariants-matrix)
 - [7. Chain Patterns & Role Matrix](#chain-patterns--role-matrix)
@@ -68,7 +68,7 @@ This repository is not the confidential-computing project `edgelesssys/marblerun
 - [14. Security Policy & Operational Limits](#security-policy--operational-limits)
 - [15. Repository Structure & Key Assets](#repository-structure--key-assets)
 - [16. Development, Test Matrix & Verification](#development--test-matrix)
-- [17. Discovery Keywords & Disambiguation](#discovery--keywords--disambiguation)
+- [17. Disambiguation](#discovery--keywords--disambiguation)
 - [18. Statutory Notice, Liability Limitation & License (§ 521 BGB)](#statutory-notice--liability-limitation)
 
 > [!NOTE]
@@ -227,7 +227,7 @@ sequenceDiagram
 ---
 
 <a id="sec-04"></a><a id="target-personas--discoverability-queries"></a><a id="target-personas"></a>
-## 4. Target Personas & Discoverability Queries
+## 4. Target Personas
 
 | Persona ID | Target Audience | Primary Needs & Operational Pain Points |
 | :--- | :--- | :--- |
@@ -265,8 +265,6 @@ sequenceDiagram
 | **State** | Handoff files, round counters, persistent sessions (`continue` mode) |
 | **Dependencies** | Zero -- pure Python stdlib + Claude Code CLI |
 | **License** | MIT |
-
-**In short:** OpenClaw connects LLMs to conversations. MarbleRun connects LLMs to each other -- creating autonomous work loops where agents collaborate, review, and iterate without human intervention.
 
 ---
 
@@ -686,18 +684,7 @@ The CI pipeline executes automatically via `.github/workflows/tests.yml` across:
 ---
 
 <a id="sec-17"></a><a id="discovery--keywords--disambiguation"></a><a id="best-search-phrases"></a>
-## 17. Discovery Keywords & Disambiguation
-
-Use these phrases when looking for the project in search engines, GitHub search, LLM tool indexes, or internal automation documentation:
-
-| Phrase | Why it matters |
-|---|---|
-| `ellmos MarbleRun` | Distinguishes this repo from confidential-computing and game projects named MarbleRun |
-| `llmauto Claude Code automation` | Finds the package and CLI name used in code |
-| `MarbleRun LLM agent chains` | Describes the central chain-execution pattern |
-| `local-first multi-agent orchestration Python` | Captures the zero-dependency local automation use case |
-| `Claude Code agent chain runner` | Matches users searching for unattended Claude Code worker/reviewer/controller loops |
-| `llmauto autonomous agent loop` | Combines the CLI/package name with the core automation pattern |
+## 17. Disambiguation
 
 ### Disambiguation Notice
 
